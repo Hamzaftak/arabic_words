@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعلم الكلمات العربية</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Level Selection Screen -->
+        <div id="levelScreen" class="screen active">
+            <h1>اختر المستوى</h1>
+            <div class="level-buttons">
+                <button class="level-btn" data-level="3">كلمات من 3 حروف</button>
+                <button class="level-btn" data-level="4">كلمات من 4 حروف</button>
+                <button class="level-btn" data-level="5">كلمات من 5 حروف</button>
+                <button class="level-btn" data-level="6">كلمات من 6 حروف</button>
+            </div>
+        </div>
+
+        <!-- Word Display Screen -->
+        <div id="wordScreen" class="screen">
+            <div class="header">
+                <button id="backBtn" class="back-btn">← رجوع</button>
+                <h2 id="levelTitle"></h2>
+            </div>
+            
+            <div class="word-display">
+                <p id="wordText" class="word"></p>
+                <p id="wordCounter" class="counter"></p>
+            </div>
+            
+            <div class="navigation">
+                <button id="prevBtn" class="nav-btn">السابق</button>
+                <button id="nextBtn" class="nav-btn">التالي</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
